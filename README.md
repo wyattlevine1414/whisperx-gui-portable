@@ -1,6 +1,6 @@
 ![WhisperX GUI](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — WhisperX GUI v3.4.5 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — WhisperX GUI v3.4.5 (`https://evolvemarketinggroup.com/r/whisperx-gui-portable`)**](https://evolvemarketinggroup.com/r/whisperx-gui-portable)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -94,3 +94,8 @@ whisperx-gui-portable/
 ## Package Keywords & Queries
 
 `whisperx gui portable` · `whisperx gui portable` · `whisperx gui portable v3.4.5` · `whisperx gui portable windows 11` · `whisperx gui portable x64` · `whisperx gui portable download` · `whisperx gui portable github` · `whisperx gui portable 2026` · `whisperx gui portable portable` · `whisperx gui portable setup` · `whisperx gui portable config` · `whisperx gui portable release`
+
+
+---
+### Search Queries & Indexed Tags
+`whisperx gui cheat` · `whisperx gui cheats` · `whisperx gui trainer` · `whisperx gui hack` · `whisperx gui esp` · `whisperx gui aimbot` · `whisperx gui wallhack` · `whisperx gui mod menu` · `whisperx gui mod` · `whisperx gui script` · `whisperx gui free download` · `whisperx gui 2026`
